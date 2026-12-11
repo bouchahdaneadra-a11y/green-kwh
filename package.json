@@ -1,0 +1,26 @@
+{
+  "name": "green-kwh",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Green kWh - tokenized renewable energy certificates on Hyperledger Fabric and Hedera",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "h:accounts": "node src/hedera/01-accounts.js",
+    "h:topic": "node src/hedera/02-topic.js",
+    "h:token": "node src/hedera/03-token.js",
+    "h:kyc": "node src/hedera/04-associate-kyc.js",
+    "h:lifecycle": "node src/hedera/05-lifecycle.js",
+    "h:balances": "node src/hedera/06-balances.js",
+    "h:forbidden": "node src/hedera/07-forbidden-ops.js",
+    "link": "node src/link/link.js",
+    "check": "node src/link/check.js",
+    "check:tamper": "node src/link/check.js --tamper",
+    "link:demo": "node src/link/demo-link.js"
+  },
+  "dependencies": {
+    "@grpc/grpc-js": "latest",
+    "@hiero-ledger/sdk": "latest",
+    "@hyperledger/fabric-gateway": "latest",
+    "dotenv": "latest"
+  }
+}
